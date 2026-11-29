@@ -1,9 +1,9 @@
-import MatrixTrail from "./components/MatrixTrail";
+import CanvasMatrixTrail from "./components/CanvasMatrixTrail";
 
 export default function App() {
   return (
     <div className="h-screen w-full bg-neutral-950">
-      <MatrixTrail />
+      <CanvasMatrixTrail />
     </div>
   );
 }
